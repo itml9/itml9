@@ -1,18 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/bocchi-banner.png" width="100%" alt="itml9 — Computer Science master's student. Bocchi peeks over a mountain of paperwork beside Nijika, Ryo, and Kita." />
+</p>
 
-![itml9](https://count.getloli.com/get/@itml9)
+<h3 align="center">Hi, I'm itml9.</h3>
 
-<!--
-**itml9/itml9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Computer Science master's student.<br />
+  Very busy with paperwork lately.
+</p>
 
-Here are some ideas to get you started:
+<p align="center"><samp>current status:</samp></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./assets/paperwork-loop.png" width="100%" alt="Current status, in four manga panels: read, write, revise, repeat. Bocchi gets progressively more overwhelmed by paperwork, then turns into a small pink blob." />
+</p>
+
+<p align="center">
+  <img src="./assets/to-be-continued.svg" width="420" alt="To be continued..." />
+</p>
+
+<p align="center">
+  <sub>Fan artwork inspired by <a href="https://yenpress.com/titles/9781975378004-bocchi-the-rock-vol-1">Bocchi the Rock!</a> · Aki Hamazi / Houbunsha</sub>
+</p>
